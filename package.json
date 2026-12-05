@@ -4,7 +4,7 @@
   "engines": {
     "node": ">=22.23.5 <23"
   },
-  "packageManager": "pnpm@11.28.11+sha512.740184d10f81f5d5b165be88560ee7ba62406c4134896abc27a580109eec2f47c1e41d91251c944c2cababcb1c22461799ebb72de2ec625af2030b0e36c735a3",
+  "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9",
   "scripts": {
     "build": "turbo run build",
     "clean": "git clean -xdf node_modules",
@@ -23,9 +23,9 @@
   },
   "devDependencies": {
     "@pbn/prettier-config": "workspace:*",
-    "@turbo/gen": "2.11.11",
+    "@turbo/gen": "2.11.13",
     "prettier": "catalog:lint",
-    "turbo": "2.11.11",
+    "turbo": "2.11.13",
     "typescript": "catalog:types",
     "typescript-native": "catalog:types"
   },
