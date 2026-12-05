@@ -47,6 +47,7 @@ catalogs:
     zod: 4.6.7
 
 nodeLinker: hoisted
+minimumReleaseAge: 2880
 
 allowBuilds:
   esbuild: true

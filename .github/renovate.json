@@ -17,7 +17,7 @@
     },
     {
       "matchDatasources": ["npm"],
-      "minimumReleaseAge": "3 days"
+      "minimumReleaseAge": "2 days"
     }
   ],
   "updateInternalDeps": true,
