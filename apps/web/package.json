@@ -27,6 +27,7 @@
     "react": "catalog:framework",
     "react-dom": "catalog:framework",
     "react-hotkeys-hook": "catalog:frontend",
+    "react-icons": "catalog:frontend",
     "three": "0.187.0",
     "three-globe": "2.45.7",
     "zod": "catalog:utils"
@@ -41,12 +42,14 @@
     "@types/node": "catalog:types",
     "@types/react": "catalog:types",
     "@types/react-dom": "catalog:types",
+    "@types/three": "0.180.0",
     "dotenv-cli": "catalog:script",
     "eslint": "catalog:lint",
     "jiti": "catalog:script",
     "prettier": "catalog:lint",
     "tailwindcss": "catalog:build",
     "typescript": "catalog:types",
+    "typescript-eslint": "catalog:lint",
     "typescript-native": "catalog:types"
   },
   "prettier": "@pbn/prettier-config"

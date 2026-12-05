@@ -26,6 +26,7 @@
   "devDependencies": {
     "@pbn/prettier-config": "workspace:*",
     "@pbn/tsconfig": "workspace:*",
+    "@types/node": "catalog:types",
     "eslint": "catalog:lint",
     "prettier": "catalog:lint",
     "typescript": "catalog:types",

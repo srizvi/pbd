@@ -28,7 +28,7 @@
     "class-variance-authority": "catalog:utils",
     "embla-carousel-react": "8.6.0",
     "next-themes": "catalog:frontend",
-    "react-icons": "5.7.0",
+    "react-icons": "catalog:frontend",
     "sonner": "catalog:frontend",
     "tailwind-merge": "catalog:frontend"
   },
