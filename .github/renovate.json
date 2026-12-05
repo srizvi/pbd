@@ -4,8 +4,10 @@
   "semanticCommits": "enabled",
   "semanticCommitType": "chore",
   "semanticCommitScope": "deps",
-  "dependencyDashboardTitle": "chore: dependency dashboard",
-  "dependencyDashboardLabels": ["chore", "dependencies", "renovatebot"],
+  "dependencyDashboard": {
+    "title": "chore: dependency dashboard",
+    "labels": ["chore", "dependencies", "renovatebot"]
+  },
   "labels": ["chore", "dependencies", "renovatebot"],
   "automerge": false,
   "packageRules": [
@@ -21,7 +23,10 @@
   "updateInternalDeps": true,
   "rangeStrategy": "bump",
   "npm": {
-    "managerFilePatterns": ["/(^|/)package\\.json$/", "/(^|/)package\\.json\\.hbs$/"]
+    "managerFilePatterns": [
+      "/(^|/)package\\.json$/",
+      "/(^|/)package\\.json\\.hbs$/"
+    ]
   },
   "timezone": "Asia/Singapore",
   "schedule": ["* * 1,15 * *"]
