@@ -351,6 +351,9 @@ importers:
       next:
         specifier: catalog:framework
         version: 16.5.0(@babel/core@7.29.7)(@types/node@22.20.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next-themes:
+        specifier: catalog:frontend
+        version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: catalog:framework
         version: 19.3.1

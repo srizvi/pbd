@@ -24,6 +24,7 @@
     "lodash": "4.18.1",
     "motion": "catalog:frontend",
     "next": "catalog:framework",
+    "next-themes": "catalog:frontend",
     "react": "catalog:framework",
     "react-dom": "catalog:framework",
     "react-hotkeys-hook": "catalog:frontend",
