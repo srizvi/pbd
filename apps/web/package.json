@@ -28,7 +28,7 @@
     "react-dom": "catalog:framework",
     "react-hotkeys-hook": "catalog:frontend",
     "three": "0.187.0",
-    "three-globe": "2.45.6",
+    "three-globe": "2.45.7",
     "zod": "catalog:utils"
   },
   "devDependencies": {
