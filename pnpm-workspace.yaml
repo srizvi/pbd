@@ -37,7 +37,7 @@ catalogs:
   types:
     '@types/lodash': 4.17.28
     '@types/node': 22.20.7
-    '@types/react': 19.3.3
+    '@types/react': 19.3.4
     '@types/react-dom': 19.3.0
     # ESLint and Next.js load the TypeScript 6 compiler API.
     typescript: npm:@typescript/typescript6@6.0.2
